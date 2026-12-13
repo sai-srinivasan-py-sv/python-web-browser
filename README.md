@@ -5,6 +5,7 @@ This is a basic web browser that has been developed using Python along with PyQt
 
 
 Features:
+
 •Home – open home page.
 
 •Back – go back to last visited web page.
