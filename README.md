@@ -5,11 +5,17 @@ This is a basic web browser that has been developed using Python along with PyQt
 
 Features:
 •Home – open home page.
+
 •Back – go back to last visited web page.
+
 •Forward – go forward to next web page.
+
 •Reload – re-load a web page.
+
 •Stop – halt loading of a web page.
+
 •Url bar – type in web site URLs.
+
 •GUI – basic desktop GUI (developed using PyQt5).
 
 Technologies:
